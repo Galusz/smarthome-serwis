@@ -1,0 +1,147 @@
+{"msg": "Error connecting to camera stream rtsp://admin:Hasl03087@192.168.114.37:554/Streaming/Channels/101", "secrets": ["Hasl03087", "192.168.114.37", "admin:Hasl03087"]}
+{"msg": "Error connecting to camera stream rtsp://admin:Hasl032d1@192.168.15.25:554/Streaming/Channels/101", "secrets": ["Hasl032d1", "192.168.15.25", "admin:Hasl032d1"]}
+{"msg": "Error connecting to camera stream rtsp://admin:Hasl06706@192.168.214.58:554/Streaming/Channels/101", "secrets": ["Hasl06706", "192.168.214.58", "admin:Hasl06706"]}
+{"msg": "Error connecting to camera stream rtsp://admin:Hasl0e805@192.168.216.89:554/Streaming/Channels/101", "secrets": ["Hasl0e805", "192.168.216.89", "admin:Hasl0e805"]}
+{"msg": "Error connecting to camera stream rtsp://admin:Hasl0846a@192.168.52.25:554/Streaming/Channels/101", "secrets": ["Hasl0846a", "192.168.52.25", "admin:Hasl0846a"]}
+{"msg": "Error connecting to camera stream rtsp://admin:Hasl0c3bb@192.168.135.208:554/Streaming/Channels/101", "secrets": ["Hasl0c3bb", "192.168.135.208", "admin:Hasl0c3bb"]}
+{"msg": "Error connecting to camera stream rtsp://admin:Hasl01e3c@192.168.40.143:554/Streaming/Channels/101", "secrets": ["Hasl01e3c", "192.168.40.143", "admin:Hasl01e3c"]}
+{"msg": "Error connecting to camera stream rtsp://admin:Hasl09b62@192.168.23.171:554/Streaming/Channels/101", "secrets": ["Hasl09b62", "192.168.23.171", "admin:Hasl09b62"]}
+{"msg": "Error connecting to camera stream rtsp://admin:Hasl07927@192.168.51.99:554/Streaming/Channels/101", "secrets": ["Hasl07927", "192.168.51.99", "admin:Hasl07927"]}
+{"msg": "Error connecting to camera stream rtsp://admin:Hasl08eb5@192.168.189.92:554/Streaming/Channels/101", "secrets": ["Hasl08eb5", "192.168.189.92", "admin:Hasl08eb5"]}
+{"msg": "Error fetching data from https://api.example.com/v1/devices?access_token=682575ec87a171ac826a6fce48478dcb74f21345&page=2", "secrets": ["682575ec87a171ac826a6fce48478dcb74f21345"]}
+{"msg": "Error fetching data from https://api.example.com/v1/devices?access_token=d2cce8038a39d5e0853964b50af03b971722f244&page=2", "secrets": ["d2cce8038a39d5e0853964b50af03b971722f244"]}
+{"msg": "Error fetching data from https://api.example.com/v1/devices?access_token=f58d669cbee3772a077021721a278f64f7fd633d&page=2", "secrets": ["f58d669cbee3772a077021721a278f64f7fd633d"]}
+{"msg": "Error fetching data from https://api.example.com/v1/devices?access_token=bdde131ca3766e4d58e72e310275dff6c15c0c8e&page=2", "secrets": ["bdde131ca3766e4d58e72e310275dff6c15c0c8e"]}
+{"msg": "Error fetching data from https://api.example.com/v1/devices?access_token=9df469611a11f5125227c3712da86a78c49ea20e&page=2", "secrets": ["9df469611a11f5125227c3712da86a78c49ea20e"]}
+{"msg": "Error fetching data from https://api.example.com/v1/devices?access_token=32684b27b95e909348334896a68f812d810a485e&page=2", "secrets": ["32684b27b95e909348334896a68f812d810a485e"]}
+{"msg": "Error fetching data from https://api.example.com/v1/devices?access_token=d03241b4d419b1b673bd4755d05ad7853c1f76eb&page=2", "secrets": ["d03241b4d419b1b673bd4755d05ad7853c1f76eb"]}
+{"msg": "Error fetching data from https://api.example.com/v1/devices?access_token=97706ca828bca0385813dbad3c681d06bd2aa399&page=2", "secrets": ["97706ca828bca0385813dbad3c681d06bd2aa399"]}
+{"msg": "Unexpected response 401 for request with Authorization: Bearer eyJqaUZsSjIMaq8Yrv5Ln9Q.kTZj1ATSNbylmpUdccrNgey59yvKqFSgqonVF09Q.8wPrTOzMJBCPen2xEda4okMtsYfZ9Q", "secrets": ["eyJqaUZsSjIMaq8Yrv5Ln9Q.kTZj1ATSNbylmpUdccrNgey59yvKqFSgqonVF09Q.8wPrTOzMJBCPen2xEda4okMtsYfZ9Q"]}
+{"msg": "Unexpected response 401 for request with Authorization: Bearer eyJPJpsA5w3x4GxbOLz9s9Q.hdDjP62HdIzdqhjmU8w5cn0u5gb16jc5Kv3ecQ9Q.wP1oRxxhfoPRcEtSPRVU5iFIJOYs9Q", "secrets": ["eyJPJpsA5w3x4GxbOLz9s9Q.hdDjP62HdIzdqhjmU8w5cn0u5gb16jc5Kv3ecQ9Q.wP1oRxxhfoPRcEtSPRVU5iFIJOYs9Q"]}
+{"msg": "Unexpected response 401 for request with Authorization: Bearer eyJJtNEaaVidaDN1aY5xl9Q.8sB24wkYeA8WTwY2591aivvizm5OfORbfBYVqr9Q.zZuK1d6IniB6ZlkqBFpbI3dLDQYU9Q", "secrets": ["eyJJtNEaaVidaDN1aY5xl9Q.8sB24wkYeA8WTwY2591aivvizm5OfORbfBYVqr9Q.zZuK1d6IniB6ZlkqBFpbI3dLDQYU9Q"]}
+{"msg": "Unexpected response 401 for request with Authorization: Bearer eyJNdUVw4YRw81aQ1FeBv9Q.iD8WOpEx9pCwB8PM1BnJPIeqHk8NdsQxXKmm9v9Q.tHx0K9TGlB7Tkr69YZ8tMEls1oPG9Q", "secrets": ["eyJNdUVw4YRw81aQ1FeBv9Q.iD8WOpEx9pCwB8PM1BnJPIeqHk8NdsQxXKmm9v9Q.tHx0K9TGlB7Tkr69YZ8tMEls1oPG9Q"]}
+{"msg": "Unexpected response 401 for request with Authorization: Bearer eyJsxT2rmzHykyCWibqXE9Q.gpVA2a0fGb9Xo51dtJbLuh9pRnz6ixedb0ulRU9Q.2P17FR4cPwdknqYVBf2ULfNWzQVR9Q", "secrets": ["eyJsxT2rmzHykyCWibqXE9Q.gpVA2a0fGb9Xo51dtJbLuh9pRnz6ixedb0ulRU9Q.2P17FR4cPwdknqYVBf2ULfNWzQVR9Q"]}
+{"msg": "Unexpected response 401 for request with Authorization: Bearer eyJ4ms4RjAh8MFPuafjwP9Q.septfcyBFSOZsPTqlXejhWbvjVWsdRTQOHuMUH9Q.vi8wsLMNveRulwhmSG1MSOXLTAti9Q", "secrets": ["eyJ4ms4RjAh8MFPuafjwP9Q.septfcyBFSOZsPTqlXejhWbvjVWsdRTQOHuMUH9Q.vi8wsLMNveRulwhmSG1MSOXLTAti9Q"]}
+{"msg": "Unexpected response 401 for request with Authorization: Bearer eyJIRCDjSs8Io3wfG3AkS9Q.eecVL9DQ83eH0EZfEkorDJJzk8TFPHjwammynO9Q.xhYc6cT3lbTknDn9vG8wNoNQqFKP9Q", "secrets": ["eyJIRCDjSs8Io3wfG3AkS9Q.eecVL9DQ83eH0EZfEkorDJJzk8TFPHjwammynO9Q.xhYc6cT3lbTknDn9vG8wNoNQqFKP9Q"]}
+{"msg": "Unexpected response 401 for request with Authorization: Bearer eyJLjEKAacsmeSCOStSs39Q.dErO7Qyyolqz7MbHiOpJ6R0JEDKyTmv0k6ScHd9Q.sTsZ8RgifcFmC4bvUmQBFO9r13kl9Q", "secrets": ["eyJLjEKAacsmeSCOStSs39Q.dErO7Qyyolqz7MbHiOpJ6R0JEDKyTmv0k6ScHd9Q.sTsZ8RgifcFmC4bvUmQBFO9r13kl9Q"]}
+{"msg": "Login failed for account kasia98@gmail.com: invalid credentials", "secrets": ["kasia98@gmail.com"]}
+{"msg": "Login failed for account marek35@gmail.com: invalid credentials", "secrets": ["marek35@gmail.com"]}
+{"msg": "Login failed for account marek6@gmail.com: invalid credentials", "secrets": ["marek6@gmail.com"]}
+{"msg": "Login failed for account kasia61@gmail.com: invalid credentials", "secrets": ["kasia61@gmail.com"]}
+{"msg": "Login failed for account marek84@gmail.com: invalid credentials", "secrets": ["marek84@gmail.com"]}
+{"msg": "Login failed for account jan.kowalski36@gmail.com: invalid credentials", "secrets": ["jan.kowalski36@gmail.com"]}
+{"msg": "Login failed for account kasia75@gmail.com: invalid credentials", "secrets": ["kasia75@gmail.com"]}
+{"msg": "Login failed for account jan.kowalski82@gmail.com: invalid credentials", "secrets": ["jan.kowalski82@gmail.com"]}
+{"msg": "Cannot connect to host 10.251.46.121:8123 ssl:default [Connect call failed ('10.251.46.121', 8123)]", "secrets": ["10.251.46.121"]}
+{"msg": "Cannot connect to host 10.178.209.86:8123 ssl:default [Connect call failed ('10.178.209.86', 8123)]", "secrets": ["10.178.209.86"]}
+{"msg": "Cannot connect to host 10.164.53.220:8123 ssl:default [Connect call failed ('10.164.53.220', 8123)]", "secrets": ["10.164.53.220"]}
+{"msg": "Cannot connect to host 10.82.168.106:8123 ssl:default [Connect call failed ('10.82.168.106', 8123)]", "secrets": ["10.82.168.106"]}
+{"msg": "Cannot connect to host 10.253.147.170:8123 ssl:default [Connect call failed ('10.253.147.170', 8123)]", "secrets": ["10.253.147.170"]}
+{"msg": "Cannot connect to host 10.205.18.117:8123 ssl:default [Connect call failed ('10.205.18.117', 8123)]", "secrets": ["10.205.18.117"]}
+{"msg": "Cannot connect to host 10.45.161.65:8123 ssl:default [Connect call failed ('10.45.161.65', 8123)]", "secrets": ["10.45.161.65"]}
+{"msg": "Cannot connect to host 10.165.59.249:8123 ssl:default [Connect call failed ('10.165.59.249', 8123)]", "secrets": ["10.165.59.249"]}
+{"msg": "Unable to reach device at [fe80::c0ed:16bf:e16:849e]:5683", "secrets": ["fe80::c0ed:16bf:e16:849e"]}
+{"msg": "Got invalid response from 2a02:a311:f307:590d:273e:34f9:8dff:7e4c", "secrets": ["2a02:a311:f307:590d:273e:34f9:8dff:7e4c"]}
+{"msg": "Unable to reach device at [fe80::6428:da80:99f:4efb]:5683", "secrets": ["fe80::6428:da80:99f:4efb"]}
+{"msg": "Got invalid response from 2a02:a311:acea:67c7:d1af:cc4f:14a3:e3e0", "secrets": ["2a02:a311:acea:67c7:d1af:cc4f:14a3:e3e0"]}
+{"msg": "Unable to reach device at [fe80::4d42:f8ac:2ac:af12]:5683", "secrets": ["fe80::4d42:f8ac:2ac:af12"]}
+{"msg": "Got invalid response from 2a02:a311:7972:d33e:5901:a19b:bd47:d555", "secrets": ["2a02:a311:7972:d33e:5901:a19b:bd47:d555"]}
+{"msg": "Unable to reach device at [fe80::2c7f:47e8:e80:e952]:5683", "secrets": ["fe80::2c7f:47e8:e80:e952"]}
+{"msg": "Got invalid response from 2a02:a311:eb9d:8e96:cf37:cb99:0c80:1f97", "secrets": ["2a02:a311:eb9d:8e96:cf37:cb99:0c80:1f97"]}
+{"msg": "Unable to reach device at [fe80::b768:4319:e1b:429a]:5683", "secrets": ["fe80::b768:4319:e1b:429a"]}
+{"msg": "Got invalid response from 2a02:a311:d564:b858:f9a3:e247:cb2c:083e", "secrets": ["2a02:a311:d564:b858:f9a3:e247:cb2c:083e"]}
+{"msg": "Unable to reach device at [fe80::b8cb:37f0:a72:e9d3]:5683", "secrets": ["fe80::b8cb:37f0:a72:e9d3"]}
+{"msg": "Got invalid response from 2a02:a311:4119:f337:4ceb:d4d3:fd81:b6ee", "secrets": ["2a02:a311:4119:f337:4ceb:d4d3:fd81:b6ee"]}
+{"msg": "Device 7B:3B:B1:C8:63:E2 did not respond to ping", "secrets": ["7B:3B:B1:C8:63:E2"]}
+{"msg": "New bluetooth device 60-1a-74-62-66-7a seen", "secrets": ["60-1a-74-62-66-7a"]}
+{"msg": "Device 40:84:48:53:04:0B did not respond to ping", "secrets": ["40:84:48:53:04:0B"]}
+{"msg": "New bluetooth device 7a-05-81-4d-32-fe seen", "secrets": ["7a-05-81-4d-32-fe"]}
+{"msg": "Device B3:E7:19:E0:1F:CD did not respond to ping", "secrets": ["B3:E7:19:E0:1F:CD"]}
+{"msg": "New bluetooth device 3f-e2-2a-42-48-ac seen", "secrets": ["3f-e2-2a-42-48-ac"]}
+{"msg": "Device 9E:D3:36:DE:7D:AE did not respond to ping", "secrets": ["9E:D3:36:DE:7D:AE"]}
+{"msg": "New bluetooth device cd-3a-da-8b-4f-22 seen", "secrets": ["cd-3a-da-8b-4f-22"]}
+{"msg": "Device 22:D3:B4:1A:3D:BD did not respond to ping", "secrets": ["22:D3:B4:1A:3D:BD"]}
+{"msg": "New bluetooth device 19-9b-36-4f-73-bb seen", "secrets": ["19-9b-36-4f-73-bb"]}
+{"msg": "Device 38:7D:08:05:89:AB did not respond to ping", "secrets": ["38:7D:08:05:89:AB"]}
+{"msg": "New bluetooth device 05-4c-24-02-6c-de seen", "secrets": ["05-4c-24-02-6c-de"]}
+{"msg": "Device A5:B9:A2:14:51:28 did not respond to ping", "secrets": ["A5:B9:A2:14:51:28"]}
+{"msg": "New bluetooth device ed-fe-d8-63-bd-39 seen", "secrets": ["ed-fe-d8-63-bd-39"]}
+{"msg": "Device F9:17:C1:06:96:48 did not respond to ping", "secrets": ["F9:17:C1:06:96:48"]}
+{"msg": "New bluetooth device 9a-30-fd-54-c7-b2 seen", "secrets": ["9a-30-fd-54-c7-b2"]}
+{"msg": "Shelly device shellyplus1pm-c1d0e2adcd93 is offline", "secrets": ["c1d0e2adcd93"]}
+{"msg": "Shelly device shellyplus1pm-c0a5eb2d37dc is offline", "secrets": ["c0a5eb2d37dc"]}
+{"msg": "Shelly device shellyplus1pm-2c9a7a5236bb is offline", "secrets": ["2c9a7a5236bb"]}
+{"msg": "Shelly device shellyplus1pm-4734865425fe is offline", "secrets": ["4734865425fe"]}
+{"msg": "Shelly device shellyplus1pm-eaa4e2fe981b is offline", "secrets": ["eaa4e2fe981b"]}
+{"msg": "Shelly device shellyplus1pm-29ee11b922ce is offline", "secrets": ["29ee11b922ce"]}
+{"msg": "Invalid api_key=lj9yv5Cc6zkpMUmegJ9DcGz51VtFgp9Q provided", "secrets": ["lj9yv5Cc6zkpMUmegJ9DcGz51VtFgp9Q"]}
+{"msg": "MQTT connection refused with password: pa55517ee5", "secrets": ["pa55517ee5"]}
+{"msg": "OAuth refresh failed, client_secret=s3crbb9cda", "secrets": ["s3crbb9cda"]}
+{"msg": "Invalid api_key=rmDyopVEVGjrYSQu2q96m3JVFlqJ6W9Q provided", "secrets": ["rmDyopVEVGjrYSQu2q96m3JVFlqJ6W9Q"]}
+{"msg": "MQTT connection refused with password: pa559c429c", "secrets": ["pa559c429c"]}
+{"msg": "OAuth refresh failed, client_secret=s3cra42db0", "secrets": ["s3cra42db0"]}
+{"msg": "Invalid api_key=XTL8NV8xfMOIJES2yGgxi1v4hCqV4x9Q provided", "secrets": ["XTL8NV8xfMOIJES2yGgxi1v4hCqV4x9Q"]}
+{"msg": "MQTT connection refused with password: pa554c4555", "secrets": ["pa554c4555"]}
+{"msg": "OAuth refresh failed, client_secret=s3cre1db7e", "secrets": ["s3cre1db7e"]}
+{"msg": "Invalid api_key=nSwvycOiPT9zye51MXr8kcdxSxYgha9Q provided", "secrets": ["nSwvycOiPT9zye51MXr8kcdxSxYgha9Q"]}
+{"msg": "MQTT connection refused with password: pa5556481f", "secrets": ["pa5556481f"]}
+{"msg": "OAuth refresh failed, client_secret=s3crb33925", "secrets": ["s3crb33925"]}
+{"msg": "Invalid api_key=Rc5gJ1bF86O0c4W7BaDZgXPYFXOBU79Q provided", "secrets": ["Rc5gJ1bF86O0c4W7BaDZgXPYFXOBU79Q"]}
+{"msg": "MQTT connection refused with password: pa553a4419", "secrets": ["pa553a4419"]}
+{"msg": "OAuth refresh failed, client_secret=s3crf4fe02", "secrets": ["s3crf4fe02"]}
+{"msg": "Invalid api_key=BQN1Jj8umhbHxSPTHDPaoyndEH15fm9Q provided", "secrets": ["BQN1Jj8umhbHxSPTHDPaoyndEH15fm9Q"]}
+{"msg": "MQTT connection refused with password: pa550749d0", "secrets": ["pa550749d0"]}
+{"msg": "OAuth refresh failed, client_secret=s3crb7d52b", "secrets": ["s3crb7d52b"]}
+{"msg": "SMS notification to +48 534 638 657 failed", "secrets": ["+48 534 638 657"]}
+{"msg": "Account number 644738967 is locked", "secrets": ["644738967"]}
+{"msg": "SMS notification to +48 759 667 120 failed", "secrets": ["+48 759 667 120"]}
+{"msg": "Account number 519246503 is locked", "secrets": ["519246503"]}
+{"msg": "SMS notification to +48 740 144 750 failed", "secrets": ["+48 740 144 750"]}
+{"msg": "Account number 515410649 is locked", "secrets": ["515410649"]}
+{"msg": "SMS notification to +48 691 359 865 failed", "secrets": ["+48 691 359 865"]}
+{"msg": "Account number 117439966 is locked", "secrets": ["117439966"]}
+{"msg": "SMS notification to +48 682 907 169 failed", "secrets": ["+48 682 907 169"]}
+{"msg": "Account number 470228863 is locked", "secrets": ["470228863"]}
+{"msg": "SMS notification to +48 623 850 772 failed", "secrets": ["+48 623 850 772"]}
+{"msg": "Account number 774585778 is locked", "secrets": ["774585778"]}
+{"msg": "Weather lookup failed for 52.208699,21.908977", "secrets": ["52.208699", "21.908977"]}
+{"msg": "Weather lookup failed for 52.710169,21.870899", "secrets": ["52.710169", "21.870899"]}
+{"msg": "Weather lookup failed for 52.893435,21.448671", "secrets": ["52.893435", "21.448671"]}
+{"msg": "Weather lookup failed for 52.239890,21.146489", "secrets": ["52.239890", "21.146489"]}
+{"msg": "Weather lookup failed for 52.469412,21.672536", "secrets": ["52.469412", "21.672536"]}
+{"msg": "Cannot read /home/jan.kowalski/.homeassistant/secrets.yaml", "secrets": ["/home/jan.kowalski"]}
+{"msg": "Permission denied: C:\\Users\\jan.kowalski\\AppData\\Roaming\\hass", "secrets": ["Users\\jan.kowalski"]}
+{"msg": "Cannot read /home/marek/.homeassistant/secrets.yaml", "secrets": ["/home/marek"]}
+{"msg": "Permission denied: C:\\Users\\marek\\AppData\\Roaming\\hass", "secrets": ["Users\\marek"]}
+{"msg": "Cannot read /home/kasia/.homeassistant/secrets.yaml", "secrets": ["/home/kasia"]}
+{"msg": "Permission denied: C:\\Users\\kasia\\AppData\\Roaming\\hass", "secrets": ["Users\\kasia"]}
+{"msg": "Cannot read /home/marek/.homeassistant/secrets.yaml", "secrets": ["/home/marek"]}
+{"msg": "Permission denied: C:\\Users\\marek\\AppData\\Roaming\\hass", "secrets": ["Users\\marek"]}
+{"msg": "Cannot read /home/jan.kowalski/.homeassistant/secrets.yaml", "secrets": ["/home/jan.kowalski"]}
+{"msg": "Permission denied: C:\\Users\\jan.kowalski\\AppData\\Roaming\\hass", "secrets": ["Users\\jan.kowalski"]}
+{"msg": "Template error for person.marek state", "secrets": ["person.marek"]}
+{"msg": "device_tracker.marek_phone is not available", "secrets": ["device_tracker.marek_phone"]}
+{"msg": "Template error for person.jan_kowalski state", "secrets": ["person.jan_kowalski"]}
+{"msg": "device_tracker.jan_kowalski_phone is not available", "secrets": ["device_tracker.jan_kowalski_phone"]}
+{"msg": "Template error for person.marek state", "secrets": ["person.marek"]}
+{"msg": "device_tracker.marek_phone is not available", "secrets": ["device_tracker.marek_phone"]}
+{"msg": "Template error for person.kasia state", "secrets": ["person.kasia"]}
+{"msg": "device_tracker.kasia_phone is not available", "secrets": ["device_tracker.kasia_phone"]}
+{"msg": "Template error for person.kasia state", "secrets": ["person.kasia"]}
+{"msg": "device_tracker.kasia_phone is not available", "secrets": ["device_tracker.kasia_phone"]}
+{"msg": "Received webhook with webhook_id: 2e196161a9cf8169b1a83bdceca5ffb82d2d59a32a99ed5ebe1bd812cb504e14", "secrets": ["2e196161a9cf8169b1a83bdceca5ffb82d2d59a32a99ed5ebe1bd812cb504e14"]}
+{"msg": "Duplicate entry for token: EPxpXXY8kCmJrc8XXcwEkI9Q", "secrets": ["EPxpXXY8kCmJrc8XXcwEkI9Q"]}
+{"msg": "Received webhook with webhook_id: bca87305fc388e69f6342e5e2ab29955b73647f0bbe4229cfdd24a2eeb454d13", "secrets": ["bca87305fc388e69f6342e5e2ab29955b73647f0bbe4229cfdd24a2eeb454d13"]}
+{"msg": "Duplicate entry for token: hJTKKU7tOW88h5S2FQMo9j9Q", "secrets": ["hJTKKU7tOW88h5S2FQMo9j9Q"]}
+{"msg": "Received webhook with webhook_id: 8492545a102186d0f99f7c9e215edfe6a4aabc4b3a7e38e74319cd75aa65fef9", "secrets": ["8492545a102186d0f99f7c9e215edfe6a4aabc4b3a7e38e74319cd75aa65fef9"]}
+{"msg": "Duplicate entry for token: fBF8Zgd9PNlWDDSfm41pre9Q", "secrets": ["fBF8Zgd9PNlWDDSfm41pre9Q"]}
+{"msg": "Received webhook with webhook_id: 903d48bcb1c16b92ce8343cbab46c1114afe44aa5c9af9f0ba3d90f871f5c471", "secrets": ["903d48bcb1c16b92ce8343cbab46c1114afe44aa5c9af9f0ba3d90f871f5c471"]}
+{"msg": "Duplicate entry for token: k8sHMBcUaJasNagxn6e32v9Q", "secrets": ["k8sHMBcUaJasNagxn6e32v9Q"]}
+{"msg": "Proxy user0:Pw146af@proxy.local:3128 rejected", "secrets": ["user0:Pw146af"]}
+{"msg": "Proxy user1:Pwca5ea@proxy.local:3128 rejected", "secrets": ["user1:Pwca5ea"]}
+{"msg": "Proxy user2:Pwb8f67@proxy.local:3128 rejected", "secrets": ["user2:Pwb8f67"]}
+{"msg": "Proxy user3:Pw89799@proxy.local:3128 rejected", "secrets": ["user3:Pw89799"]}
+{"msg": "Error fetching %s data: %s", "secrets": []}
+{"msg": "Setup of %s is taking over %s seconds.", "secrets": []}
+{"msg": "Update of %s is taking over %s seconds", "secrets": []}
+{"msg": "Entity %s (%s) is using deprecated supported features values", "secrets": []}

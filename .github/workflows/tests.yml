@@ -1,0 +1,25 @@
+name: Tests
+on:
+  push:
+  pull_request:
+  schedule:
+    - cron: "0 5 * * 3"   # weekly: beta / dev (allowed to fail)
+jobs:
+  pytest:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          # min: pin the phcc release that ships HA 2025.6.x (look it up on PyPI before enabling)
+          - {name: min, phcc: "pytest-homeassistant-custom-component<0.14", python: "3.13", experimental: true}
+          - {name: stable, phcc: "pytest-homeassistant-custom-component", python: "3.13", experimental: false}
+          - {name: beta, phcc: "--pre pytest-homeassistant-custom-component", python: "3.13", experimental: true}
+    continue-on-error: ${{ matrix.experimental }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: pip install ${{ matrix.phcc }}
+      - run: pytest -q

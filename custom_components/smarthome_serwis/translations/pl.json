@@ -1,0 +1,182 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Opieka serwisowa",
+        "description": "Instalator dostanie powiadomienia o awariach i stanie technicznym tego systemu.\n\n**Instalator widzi:** wersje, aktualizacje, kopie zapasowe, stan dysku, listę modeli urządzeń i baterie, liczbę błędów.\n\n**Nie widzi:** kamer, mikrofonów, historii włączania świateł, lokalizacji, haseł, tego, kiedy jesteś w domu.\n\nSmartHome Serwis to monitoring techniczny w trybie *best effort*. **To nie jest system alarmowy** ani system ochrony mienia i nie gwarantuje dostarczenia powiadomień.\n\n[Polityka prywatności]({privacy_url})",
+        "data": {
+          "level": "Poziom udostępniania",
+          "share_access_url": "Udostępnij instalatorowi adres zdalnego dostępu (np. Home Assistant Cloud)",
+          "consent": "Jestem właścicielem systemu albo mam jego zgodę",
+          "relay_url": "Adres serwera (tylko dla deweloperów)"
+        },
+        "data_description": {
+          "level": "**Podstawowy** (zalecany): bez nazw urządzeń i pomieszczeń, z logów tylko liczniki błędów. **Pełny**: dodatkowo nazwy urządzeń i pomieszczeń, tytuły integracji i do 5 oczyszczonych szablonów błędów na integrację."
+        }
+      },
+      "sas": {
+        "title": "Porównaj kody",
+        "description": "Porównaj kod na obu ekranach:\n\n# {sas}\n\nJeśli kod w aplikacji instalatora jest inny, wybierz „Kody się różnią”.",
+        "data": {
+          "match": "Czy kody są takie same?"
+        }
+      }
+    },
+    "progress": {
+      "pair": "Otwórz **SmartHome Serwis: Manager** → Dodaj dom → Skanuj kod.\n\n![QR]({qr})\n\nKod do wpisania ręcznie:\n\n# {code}\n\nJesteś na tym samym telefonie? Otwórz Managera → Dodaj dom → „HA gotowy – mam kod” i wpisz 6 cyfr.\n\nKod ważny 10 min.",
+      "finish": "Czekam na potwierdzenie w aplikacji instalatora… (maks. 5 min)"
+    },
+    "abort": {
+      "expired": "Kod wygasł. Zacznij parowanie od nowa.",
+      "sas_mismatch": "Kody się nie zgadzają. Połączenie przerwane ze względów bezpieczeństwa. Spróbuj ponownie i jeśli sytuacja się powtórzy, skontaktuj się z instalatorem.",
+      "relay_unreachable": "Brak połączenia z serwerem SmartHome Serwis. Sprawdź internet i spróbuj ponownie.",
+      "quota_exceeded": "Plan instalatora nie pozwala dodać kolejnego domu.",
+      "protocol_error": "Błąd bezpieczeństwa lub protokołu. Parowanie przerwane.",
+      "cancelled": "Instalator anulował parowanie.",
+      "already_configured": "Ten system jest już pod opieką. Aby zmienić instalatora, najpierw odłącz obecnego."
+    },
+    "error": {
+      "consent_required": "Potwierdź, że jesteś właścicielem systemu albo masz jego zgodę.",
+      "invalid_url": "Adres musi zaczynać się od https:// (http:// tylko dla lokalnego serwera deweloperskiego)."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Opieka serwisowa",
+        "description": "Co dokładnie wysyłamy? Ustawienia → Urządzenia i usługi → SmartHome Serwis Opieka → ⋮ → Pobierz diagnostykę.",
+        "menu_options": {
+          "sharing": "Udostępnianie i pauza",
+          "show_card": "Karta pulpitu „Pod opieką”",
+          "disconnect": "Odłącz instalatora"
+        }
+      },
+      "sharing": {
+        "title": "Udostępnianie",
+        "description": "**Instalator widzi:** wersje, aktualizacje, kopie zapasowe, stan dysku, listę modeli urządzeń i baterie, liczbę błędów.\n\n**Nie widzi:** kamer, mikrofonów, historii włączania świateł, lokalizacji, haseł, tego, kiedy jesteś w domu.\n\nSmartHome Serwis to monitoring techniczny w trybie *best effort*. **To nie jest system alarmowy** ani system ochrony mienia i nie gwarantuje dostarczenia powiadomień.",
+        "data": {
+          "level": "Poziom udostępniania",
+          "share_access_url": "Udostępnij adres zdalnego dostępu",
+          "paused": "Pauza (instalator zobaczy „Wstrzymane przez klienta”)"
+        },
+        "data_description": {
+          "level": "**Podstawowy** (zalecany): bez nazw urządzeń i pomieszczeń, z logów tylko liczniki błędów. **Pełny**: dodatkowo nazwy urządzeń i pomieszczeń, tytuły integracji i do 5 oczyszczonych szablonów błędów na integrację."
+        }
+      },
+      "show_card": {
+        "title": "Karta pulpitu",
+        "description": "Skopiuj do nowej karty (Edytuj pulpit → Dodaj kartę → Ręcznie):\n\n```yaml\n{card}\n```"
+      },
+      "disconnect": {
+        "title": "Odłącz instalatora",
+        "description": "Instalator przestanie otrzymywać informacje o tym systemie. Klucze zostaną usunięte, a serwer usunie przechowywane dane.",
+        "data": {
+          "confirm": "Tak, odłącz"
+        }
+      }
+    },
+    "abort": {
+      "disconnected": "Instalator odłączony.",
+      "disconnected_offline": "Odłączono w tym systemie, ale serwer instalatora nie potwierdził odłączenia (brak internetu). Poproś instalatora o usunięcie domu w aplikacji Manager.",
+      "not_disconnected": "Nic nie zmieniono."
+    }
+  },
+  "selector": {
+    "level": {
+      "options": {
+        "basic": "Podstawowy (zalecany)",
+        "full": "Pełny"
+      }
+    },
+    "sas_match": {
+      "options": {
+        "same": "Kody są takie same",
+        "different": "Kody się różnią"
+      }
+    }
+  },
+  "device": {
+    "care": {
+      "name": "Opieka serwisowa"
+    }
+  },
+  "entity": {
+    "binary_sensor": {
+      "connection": {
+        "name": "Połączenie"
+      }
+    },
+    "button": {
+      "report": {
+        "name": "Zgłoś problem"
+      }
+    },
+    "sensor": {
+      "last_check": {
+        "name": "Ostatnie sprawdzenie"
+      },
+      "installer": {
+        "name": "Instalator"
+      },
+      "care_until": {
+        "name": "Opieka do"
+      }
+    },
+    "switch": {
+      "sharing": {
+        "name": "Udostępnianie"
+      }
+    },
+    "text": {
+      "problem": {
+        "name": "Opis problemu"
+      }
+    }
+  },
+  "issues": {
+    "relay_unreachable": {
+      "title": "Brak połączenia z serwerem SmartHome Serwis",
+      "description": "Brak połączenia z serwerem SmartHome Serwis od 24 h. Instalator nie dostaje informacji o tym systemie."
+    },
+    "care_ended": {
+      "title": "Instalator zakończył opiekę",
+      "description": "Instalator usunął ten dom ze swojej listy. Możesz usunąć integrację SmartHome Serwis Opieka."
+    },
+    "auth_failed": {
+      "title": "Serwer odrzuca klucz tego systemu",
+      "description": "Usuń integrację i sparuj dom ponownie z instalatorem."
+    }
+  },
+  "exceptions": {
+    "not_paired": {
+      "message": "System nie jest sparowany z instalatorem."
+    },
+    "empty_report": {
+      "message": "Opis problemu jest pusty."
+    },
+    "paused": {
+      "message": "Udostępnianie jest wstrzymane. Włącz je, aby wysłać zgłoszenie."
+    },
+    "keys_missing": {
+      "message": "Brak kluczy integracji. Usuń integrację i sparuj ponownie."
+    },
+    "care_ended": {
+      "message": "Opieka instalatora została zakończona. Zgłoszenia nie można wysłać."
+    },
+    "report_failed": {
+      "message": "Serwer instalatora odrzucił zgłoszenie. Spróbuj później albo zadzwoń do instalatora."
+    }
+  },
+  "services": {
+    "zglos_problem": {
+      "name": "Zgłoś problem",
+      "description": "Wysyła zgłoszenie do instalatora (np. z automatyzacji).",
+      "fields": {
+        "message": {
+          "name": "Treść",
+          "description": "Opis problemu, maks. 200 znaków."
+        }
+      }
+    }
+  }
+}

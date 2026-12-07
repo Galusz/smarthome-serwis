@@ -1,0 +1,14 @@
+{
+  "entity": {
+    "binary_sensor": {"connection": {"default": "mdi:cloud-check-outline"}},
+    "button": {"report": {"default": "mdi:message-alert-outline"}},
+    "sensor": {
+      "installer": {"default": "mdi:account-wrench-outline"},
+      "care_until": {"default": "mdi:calendar-check-outline"},
+      "last_check": {"default": "mdi:clock-check-outline"}
+    },
+    "switch": {"sharing": {"default": "mdi:share-variant-outline"}},
+    "text": {"problem": {"default": "mdi:text-box-edit-outline"}}
+  },
+  "services": {"zglos_problem": {"service": "mdi:message-alert-outline"}}
+}

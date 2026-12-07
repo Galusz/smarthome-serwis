@@ -1,0 +1,8 @@
+zglos_problem:
+  fields:
+    message:
+      required: true
+      example: "Rolety w sypialni nie zjeżdżają"
+      selector:
+        text:
+          multiline: true

@@ -1,0 +1,2 @@
+# Same versions as CI; HA core already ships cryptography and aiohttp.
+pytest-homeassistant-custom-component

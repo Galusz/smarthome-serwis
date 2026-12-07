@@ -1,0 +1,182 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Installer care",
+        "description": "Your installer will be notified about failures and the technical condition of this system.\n\n**The installer sees:** versions, updates, backups, disk status, the list of device models and batteries, error counts.\n\n**The installer does not see:** cameras, microphones, light switching history, location, passwords, when you are at home.\n\nSmartHome Serwis is best-effort technical monitoring. **It is not an alarm system** or a property protection system and does not guarantee delivery of notifications.\n\n[Privacy policy]({privacy_url})",
+        "data": {
+          "level": "Sharing level",
+          "share_access_url": "Share the remote access URL with the installer (e.g. Home Assistant Cloud)",
+          "consent": "I own this system or have the owner's consent",
+          "relay_url": "Server URL (developers only)"
+        },
+        "data_description": {
+          "level": "**Basic** (recommended): no device or room names, only error counts from logs. **Full**: additionally device and room names, integration titles and up to 5 sanitized error templates per integration."
+        }
+      },
+      "sas": {
+        "title": "Compare the codes",
+        "description": "Compare the code on both screens:\n\n# {sas}\n\nIf the code in the installer's app is different, choose \"The codes differ\".",
+        "data": {
+          "match": "Are the codes the same?"
+        }
+      }
+    },
+    "progress": {
+      "pair": "Open **SmartHome Serwis: Manager** → Add home → Scan code.\n\n![QR]({qr})\n\nCode for manual entry:\n\n# {code}\n\nOn the same phone? Open Manager → Add home → “HA ready – I have the code” and type the 6 digits.\n\nThe code is valid for 10 minutes.",
+      "finish": "Waiting for confirmation in the installer's app… (up to 5 min)"
+    },
+    "abort": {
+      "expired": "The code expired. Start pairing again.",
+      "sas_mismatch": "The codes do not match. The connection was stopped for security reasons. Try again and if it happens again, contact your installer.",
+      "relay_unreachable": "Cannot reach the SmartHome Serwis server. Check the internet connection and try again.",
+      "quota_exceeded": "The installer's plan does not allow adding another home.",
+      "protocol_error": "Security or protocol error. Pairing stopped.",
+      "cancelled": "The installer cancelled pairing.",
+      "already_configured": "This system is already under care. Disconnect the current installer first."
+    },
+    "error": {
+      "consent_required": "Confirm that you own this system or have the owner's consent.",
+      "invalid_url": "The URL must start with https:// (http:// only for a local development server)."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Installer care",
+        "description": "What exactly do we send? Settings → Devices & services → SmartHome Serwis Opieka → ⋮ → Download diagnostics.",
+        "menu_options": {
+          "sharing": "Sharing and pause",
+          "show_card": "\"Under care\" dashboard card",
+          "disconnect": "Disconnect the installer"
+        }
+      },
+      "sharing": {
+        "title": "Sharing",
+        "description": "**The installer sees:** versions, updates, backups, disk status, the list of device models and batteries, error counts.\n\n**The installer does not see:** cameras, microphones, light switching history, location, passwords, when you are at home.\n\nSmartHome Serwis is best-effort technical monitoring. **It is not an alarm system** or a property protection system and does not guarantee delivery of notifications.",
+        "data": {
+          "level": "Sharing level",
+          "share_access_url": "Share the remote access URL",
+          "paused": "Pause (the installer sees \"Paused by the client\")"
+        },
+        "data_description": {
+          "level": "**Basic** (recommended): no device or room names, only error counts from logs. **Full**: additionally device and room names, integration titles and up to 5 sanitized error templates per integration."
+        }
+      },
+      "show_card": {
+        "title": "Dashboard card",
+        "description": "Copy into a new card (Edit dashboard → Add card → Manual):\n\n```yaml\n{card}\n```"
+      },
+      "disconnect": {
+        "title": "Disconnect the installer",
+        "description": "The installer will stop receiving information about this system. Keys are deleted and the server removes stored data.",
+        "data": {
+          "confirm": "Yes, disconnect"
+        }
+      }
+    },
+    "abort": {
+      "disconnected": "Installer disconnected.",
+      "disconnected_offline": "Disconnected here, but the installer's server did not confirm it (no internet). Ask your installer to remove the home in the Manager app.",
+      "not_disconnected": "Nothing changed."
+    }
+  },
+  "selector": {
+    "level": {
+      "options": {
+        "basic": "Basic (recommended)",
+        "full": "Full"
+      }
+    },
+    "sas_match": {
+      "options": {
+        "same": "The codes are the same",
+        "different": "The codes differ"
+      }
+    }
+  },
+  "device": {
+    "care": {
+      "name": "Installer care"
+    }
+  },
+  "entity": {
+    "binary_sensor": {
+      "connection": {
+        "name": "Connection"
+      }
+    },
+    "button": {
+      "report": {
+        "name": "Report a problem"
+      }
+    },
+    "sensor": {
+      "last_check": {
+        "name": "Last check"
+      },
+      "installer": {
+        "name": "Installer"
+      },
+      "care_until": {
+        "name": "Care until"
+      }
+    },
+    "switch": {
+      "sharing": {
+        "name": "Sharing"
+      }
+    },
+    "text": {
+      "problem": {
+        "name": "Problem description"
+      }
+    }
+  },
+  "issues": {
+    "relay_unreachable": {
+      "title": "No connection to the SmartHome Serwis server",
+      "description": "No connection to the SmartHome Serwis server for 24 h. The installer receives no information about this system."
+    },
+    "care_ended": {
+      "title": "The installer ended care",
+      "description": "The installer removed this home from their list. You can remove the SmartHome Serwis Opieka integration."
+    },
+    "auth_failed": {
+      "title": "The server rejects this system's key",
+      "description": "Remove the integration and pair the home with your installer again."
+    }
+  },
+  "exceptions": {
+    "not_paired": {
+      "message": "This system is not paired with an installer."
+    },
+    "empty_report": {
+      "message": "The problem description is empty."
+    },
+    "paused": {
+      "message": "Sharing is paused. Turn it on to send a report."
+    },
+    "keys_missing": {
+      "message": "Integration keys are missing. Remove the integration and pair again."
+    },
+    "care_ended": {
+      "message": "Care by the installer has ended. The report cannot be sent."
+    },
+    "report_failed": {
+      "message": "The installer's server rejected the report. Try again later or call your installer."
+    }
+  },
+  "services": {
+    "zglos_problem": {
+      "name": "Report a problem",
+      "description": "Sends a report to the installer (e.g. from an automation).",
+      "fields": {
+        "message": {
+          "name": "Message",
+          "description": "Problem description, max 200 characters."
+        }
+      }
+    }
+  }
+}

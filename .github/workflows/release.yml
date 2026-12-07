@@ -1,0 +1,15 @@
+name: Release
+on:
+  release:
+    types: [published]
+jobs:
+  zip:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - run: cd custom_components/smarthome_serwis && zip -r ../../smarthome_serwis.zip . -x '__pycache__/*'
+      - uses: softprops/action-gh-release@v2
+        with:
+          files: smarthome_serwis.zip
