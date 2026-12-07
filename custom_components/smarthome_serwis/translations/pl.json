@@ -2,7 +2,7 @@
   "config": {
     "step": {
       "user": {
-        "title": "Opieka serwisowa",
+        "title": "SmartHome Serwis",
         "description": "Instalator dostanie powiadomienia o awariach i stanie technicznym tego systemu.\n\n**Instalator widzi:** wersje, aktualizacje, kopie zapasowe, stan dysku, listę modeli urządzeń i baterie, liczbę błędów.\n\n**Nie widzi:** kamer, mikrofonów, historii włączania świateł, lokalizacji, haseł, tego, kiedy jesteś w domu.\n\nSmartHome Serwis to monitoring techniczny w trybie *best effort*. **To nie jest system alarmowy** ani system ochrony mienia i nie gwarantuje dostarczenia powiadomień.\n\n[Polityka prywatności]({privacy_url})",
         "data": {
           "level": "Poziom udostępniania",
@@ -43,8 +43,8 @@
   "options": {
     "step": {
       "init": {
-        "title": "Opieka serwisowa",
-        "description": "Co dokładnie wysyłamy? Ustawienia → Urządzenia i usługi → SmartHome Serwis Opieka → ⋮ → Pobierz diagnostykę.",
+        "title": "SmartHome Serwis",
+        "description": "Co dokładnie wysyłamy? Ustawienia → Urządzenia i usługi → SmartHome Serwis → ⋮ → Pobierz diagnostykę.",
         "menu_options": {
           "sharing": "Udostępnianie i pauza",
           "show_card": "Karta pulpitu „Pod opieką”",
@@ -97,7 +97,7 @@
   },
   "device": {
     "care": {
-      "name": "Opieka serwisowa"
+      "name": "SmartHome Serwis"
     }
   },
   "entity": {
@@ -119,7 +119,7 @@
         "name": "Instalator"
       },
       "care_until": {
-        "name": "Opieka do"
+        "name": "Serwis do"
       }
     },
     "switch": {
@@ -140,7 +140,7 @@
     },
     "care_ended": {
       "title": "Instalator zakończył opiekę",
-      "description": "Instalator usunął ten dom ze swojej listy. Możesz usunąć integrację SmartHome Serwis Opieka."
+      "description": "Instalator usunął ten dom ze swojej listy. Możesz usunąć integrację SmartHome Serwis."
     },
     "auth_failed": {
       "title": "Serwer odrzuca klucz tego systemu",

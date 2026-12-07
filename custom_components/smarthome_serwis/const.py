@@ -5,14 +5,14 @@ from __future__ import annotations
 from typing import Final
 
 DOMAIN: Final = "smarthome_serwis"
-AGENT_VERSION: Final = "0.1.0"
+AGENT_VERSION: Final = "0.1.1"
 PROTOCOL: Final = 1
 SCHEMA_VERSION: Final = 1
 
 # Default relay. Replace with the real ``relay.$SHARED_DOMAIN`` before release; it can be
 # overridden per entry in the config flow (advanced mode) for development and e2e tests.
 DEFAULT_RELAY_URL: Final = "https://sensmos.com/shs"
-PRIVACY_URL: Final = "https://github.com/Galusz/smarthome-serwis-opieka/blob/main/PRIVACY.md"
+PRIVACY_URL: Final = "https://github.com/Galusz/smarthome-serwis/blob/main/PRIVACY.md"
 
 CONF_AGENT_ID: Final = "agent_id"
 CONF_RELAY_URL: Final = "relay_url"
@@ -126,4 +126,4 @@ SIGNAL_UPDATED: Final = f"{DOMAIN}_updated"
 UNPAIR_RESULT_KEY: Final = f"{DOMAIN}_unpair_delivered"
 
 # Title of the persistent notifications (brand name, same in every language).
-NOTIFY_TITLE: Final = "SmartHome Serwis Opieka"
+NOTIFY_TITLE: Final = "SmartHome Serwis"

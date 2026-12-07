@@ -1,4 +1,4 @@
-"""Base entity: one service device "Opieka serwisowa" (SPEC 3.10)."""
+"""Base entity: one service device "SmartHome Serwis" (SPEC 3.10)."""
 
 from __future__ import annotations
 
@@ -23,11 +23,11 @@ class CareEntity(Entity):
         self.runtime = runtime
         self._attr_unique_id = f"{runtime.agent_id}_{self.object_suffix}"
         # Stable, language-independent entity ids that the dashboard card YAML refers to.
-        self.entity_id = f"{self.platform_domain}.opieka_serwisowa_{self.object_suffix}"
+        self.entity_id = f"{self.platform_domain}.smarthome_serwis_{self.object_suffix}"
         card = runtime.card
         self._attr_device_info = DeviceInfo(
             identifiers={(DOMAIN, runtime.agent_id)},
-            translation_key="care",  # "Opieka serwisowa" / "Installer care"
+            translation_key="care",  # "SmartHome Serwis" / "SmartHome Serwis"
             manufacturer=card.company if card and card.company else DEFAULT_MANUFACTURER,
             model=NOTIFY_TITLE,
             sw_version=AGENT_VERSION,

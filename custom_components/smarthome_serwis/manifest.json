@@ -1,15 +1,15 @@
 {
   "domain": "smarthome_serwis",
-  "name": "SmartHome Serwis Opieka",
+  "name": "SmartHome Serwis",
   "after_dependencies": ["hassio", "backup"],
   "codeowners": ["@Galusz"],
   "config_flow": true,
   "dependencies": ["http"],
-  "documentation": "https://github.com/Galusz/smarthome-serwis-opieka",
+  "documentation": "https://github.com/Galusz/smarthome-serwis",
   "integration_type": "service",
   "iot_class": "cloud_polling",
-  "issue_tracker": "https://github.com/Galusz/smarthome-serwis-opieka/issues",
+  "issue_tracker": "https://github.com/Galusz/smarthome-serwis/issues",
   "requirements": [],
   "single_config_entry": true,
-  "version": "0.1.0"
+  "version": "0.1.1"
 }

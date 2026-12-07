@@ -91,10 +91,10 @@ async def test_actions_unavailable_after_care_ended(hass, loaded_entry, relay):
     relay.fail = "gone"
     await rt.async_heartbeat()
     await hass.async_block_till_done()
-    for eid in ("button.opieka_serwisowa_zglos_problem", "switch.opieka_serwisowa_udostepnianie",
-                "text.opieka_serwisowa_opis_problemu"):
+    for eid in ("button.smarthome_serwis_zglos_problem", "switch.smarthome_serwis_udostepnianie",
+                "text.smarthome_serwis_opis_problemu"):
         assert hass.states.get(eid).state == "unavailable", eid
-    assert hass.states.get("sensor.opieka_serwisowa_instalator").state == "Marek Elektro"
+    assert hass.states.get("sensor.smarthome_serwis_instalator").state == "Marek Elektro"
 
 
 # -- #10 diagnostics redact the access URL and the client's report text --------------------------------

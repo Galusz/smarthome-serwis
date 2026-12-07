@@ -196,7 +196,7 @@ async def test_options_menu_and_sharing(hass, loaded_entry):
 async def test_options_show_card(hass, loaded_entry):
     result = await hass.config_entries.options.async_init(loaded_entry.entry_id)
     result = await hass.config_entries.options.async_configure(result["flow_id"], {"next_step_id": "show_card"})
-    assert "sensor.opieka_serwisowa_instalator" in result["description_placeholders"]["card"]
+    assert "sensor.smarthome_serwis_instalator" in result["description_placeholders"]["card"]
     result = await hass.config_entries.options.async_configure(result["flow_id"], {})
     assert result["type"] is FlowResultType.CREATE_ENTRY
 

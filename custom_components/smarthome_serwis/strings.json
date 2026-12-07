@@ -2,7 +2,7 @@
   "config": {
     "step": {
       "user": {
-        "title": "Installer care",
+        "title": "SmartHome Serwis",
         "description": "Your installer will be notified about failures and the technical condition of this system.\n\n**The installer sees:** versions, updates, backups, disk status, the list of device models and batteries, error counts.\n\n**The installer does not see:** cameras, microphones, light switching history, location, passwords, when you are at home.\n\nSmartHome Serwis is best-effort technical monitoring. **It is not an alarm system** or a property protection system and does not guarantee delivery of notifications.\n\n[Privacy policy]({privacy_url})",
         "data": {
           "level": "Sharing level",
@@ -43,8 +43,8 @@
   "options": {
     "step": {
       "init": {
-        "title": "Installer care",
-        "description": "What exactly do we send? Settings → Devices & services → SmartHome Serwis Opieka → ⋮ → Download diagnostics.",
+        "title": "SmartHome Serwis",
+        "description": "What exactly do we send? Settings → Devices & services → SmartHome Serwis → ⋮ → Download diagnostics.",
         "menu_options": {
           "sharing": "Sharing and pause",
           "show_card": "\"Under care\" dashboard card",
@@ -97,7 +97,7 @@
   },
   "device": {
     "care": {
-      "name": "Installer care"
+      "name": "SmartHome Serwis"
     }
   },
   "entity": {
@@ -140,7 +140,7 @@
     },
     "care_ended": {
       "title": "The installer ended care",
-      "description": "The installer removed this home from their list. You can remove the SmartHome Serwis Opieka integration."
+      "description": "The installer removed this home from their list. You can remove the SmartHome Serwis integration."
     },
     "auth_failed": {
       "title": "The server rejects this system's key",

@@ -1,4 +1,4 @@
-# Prywatność / Privacy – SmartHome Serwis Opieka
+# Prywatność / Privacy – SmartHome Serwis
 
 *Wersja robocza do weryfikacji prawnej (SPEC 4.10: konsultacja prawna). Draft pending legal review.*
 

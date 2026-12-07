@@ -34,7 +34,7 @@ async def test_unload_cleans_up(hass, entry_factory, relay):
     assert rt.log_handler not in logging.getLogger().handlers
     assert all(t.done() for t in tasks)
     assert rt._unsubs == []
-    assert hass.states.get("switch.opieka_serwisowa_udostepnianie").state == "unavailable"
+    assert hass.states.get("switch.smarthome_serwis_udostepnianie").state == "unavailable"
 
 
 async def test_setup_without_keys_fails(hass, relay):

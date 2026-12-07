@@ -9,13 +9,13 @@ from homeassistant.helpers import device_registry as dr
 from custom_components.smarthome_serwis import const as C
 
 IDS = {
-    "switch": "switch.opieka_serwisowa_udostepnianie",
-    "conn": "binary_sensor.opieka_serwisowa_polaczenie",
-    "last": "sensor.opieka_serwisowa_ostatnie_sprawdzenie",
-    "inst": "sensor.opieka_serwisowa_instalator",
-    "until": "sensor.opieka_serwisowa_opieka_do",
-    "text": "text.opieka_serwisowa_opis_problemu",
-    "button": "button.opieka_serwisowa_zglos_problem",
+    "switch": "switch.smarthome_serwis_udostepnianie",
+    "conn": "binary_sensor.smarthome_serwis_polaczenie",
+    "last": "sensor.smarthome_serwis_ostatnie_sprawdzenie",
+    "inst": "sensor.smarthome_serwis_instalator",
+    "until": "sensor.smarthome_serwis_serwis_do",
+    "text": "text.smarthome_serwis_opis_problemu",
+    "button": "button.smarthome_serwis_zglos_problem",
 }
 
 
@@ -30,7 +30,7 @@ async def test_entities_exist_with_card_data(hass, loaded_entry):
     assert hass.states.get(IDS["switch"]).state == "on"
     assert hass.states.get(IDS["conn"]).state == "off"
     dev = dr.async_get(hass).async_get_device({(C.DOMAIN, loaded_entry.runtime_data.agent_id)})
-    assert dev.name == "Installer care" and dev.manufacturer == "Marek Elektro" and dev.entry_type is dr.DeviceEntryType.SERVICE
+    assert dev.name == "SmartHome Serwis" and dev.manufacturer == "Marek Elektro" and dev.entry_type is dr.DeviceEntryType.SERVICE
 
 
 async def test_connection_and_last_check_update(hass, loaded_entry):

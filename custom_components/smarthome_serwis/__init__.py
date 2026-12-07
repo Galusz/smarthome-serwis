@@ -1,4 +1,4 @@
-"""SmartHome Serwis Opieka: end-to-end encrypted technical monitoring for an installer.
+"""SmartHome Serwis: end-to-end encrypted technical monitoring for an installer.
 
 Outbound-only connection to the relay; the relay never sees content (SPEC 3, 5).
 """

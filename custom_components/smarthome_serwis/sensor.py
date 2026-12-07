@@ -54,7 +54,7 @@ class InstallerSensor(CareEntity, SensorEntity):
 
 
 class CareUntilSensor(CareEntity, SensorEntity):
-    object_suffix = "opieka_do"
+    object_suffix = "serwis_do"
     platform_domain = "sensor"
     _attr_translation_key = "care_until"
     _attr_device_class = SensorDeviceClass.DATE

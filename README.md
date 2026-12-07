@@ -1,4 +1,4 @@
-# SmartHome Serwis Opieka
+# SmartHome Serwis
 
 [Polski](#polski) · [English](#english)
 
@@ -27,22 +27,22 @@ Integracja dla Home Assistant, która pozwala Twojemu **instalatorowi** opiekowa
 
 Poziom **Podstawowy** (domyślny) nie wysyła żadnych nazw urządzeń ani pomieszczeń. Poziom **Pełny** dodaje nazwy, tytuły integracji
 i do 5 oczyszczonych szablonów błędów na integrację. Dokładnie to, co wysyłamy, pokazuje **diagnostyka**:
-Ustawienia → Urządzenia i usługi → SmartHome Serwis Opieka → ⋮ → Pobierz diagnostykę. Szczegóły: [PRIVACY.md](PRIVACY.md).
+Ustawienia → Urządzenia i usługi → SmartHome Serwis → ⋮ → Pobierz diagnostykę. Szczegóły: [PRIVACY.md](PRIVACY.md).
 
 ### Instalacja
 
 1. Zainstaluj [HACS](https://hacs.xyz/docs/use/), jeśli go nie masz.
 2. Dodaj to repozytorium w HACS jednym kliknięciem:
-   [![Otwórz w HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=Galusz&repository=smarthome-serwis-opieka&category=integration)
-   (albo HACS → ⋮ → Własne repozytoria → `https://github.com/Galusz/smarthome-serwis-opieka`, kategoria *Integracja*).
-3. Pobierz **SmartHome Serwis Opieka** i uruchom ponownie Home Assistant:
+   [![Otwórz w HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=Galusz&repository=smarthome-serwis&category=integration)
+   (albo HACS → ⋮ → Własne repozytoria → `https://github.com/Galusz/smarthome-serwis`, kategoria *Integracja*).
+3. Pobierz **SmartHome Serwis** i uruchom ponownie Home Assistant:
    [![Uruchom ponownie](https://my.home-assistant.io/badges/server_controls.svg)](https://my.home-assistant.io/redirect/server_controls/)
 4. Dodaj integrację:
    [![Dodaj integrację](https://my.home-assistant.io/badges/config_flow_start.svg)](https://my.home-assistant.io/redirect/config_flow_start/?domain=smarthome_serwis)
 5. Wybierz poziom udostępniania i potwierdź zgodę. HA pokaże **kod QR** i **6-cyfrowy kod**. Instalator skanuje go w aplikacji
    (Manager → Dodaj dom → Skanuj kod) albo wpisuje kod ręcznie, np. przez telefon.
 6. **Porównaj kod bezpieczeństwa** (6 cyfr) na obu ekranach. Jeśli są różne, wybierz „Kody się różnią” – połączenie zostanie przerwane.
-7. Gotowe: pojawi się urządzenie **Opieka serwisowa** z encjami „Instalator”, „Opieka do”, „Ostatnie sprawdzenie”,
+7. Gotowe: pojawi się urządzenie **SmartHome Serwis** z encjami „Instalator”, „Serwis do”, „Ostatnie sprawdzenie”,
    „Opis problemu”, „Zgłoś problem” i przełącznikiem „Udostępnianie”. Gotową kartę pulpitu znajdziesz w opcjach integracji.
 
 ### Co możesz zrobić jako klient
@@ -66,7 +66,7 @@ Ustawienia → Urządzenia i usługi → SmartHome Serwis Opieka → ⋮ → Pob
 
 ## English
 
-A Home Assistant integration that lets your **installer** take care of your system (*SmartHome Serwis Care*): they get notified
+A Home Assistant integration that lets your **installer** take care of your system (*SmartHome Serwis*): they get notified
 about failures (lost Zigbee coordinator, full disk, missing backups…) and see the technical condition of your home in the
 **SmartHome Serwis: Manager** app. The connection is **outbound only** and **end-to-end encrypted**: the relay server cannot read the content.
 
@@ -83,23 +83,23 @@ about failures (lost Zigbee coordinator, full disk, missing backups…) and see 
 | log error counts (Full level: sanitized templates) | when you are at home |
 
 The **Basic** level (default) sends no device or room names. **Full** adds names, integration titles and up to five sanitized error
-templates per integration. Diagnostics show exactly what is sent: Settings → Devices & services → SmartHome Serwis Opieka → ⋮ →
+templates per integration. Diagnostics show exactly what is sent: Settings → Devices & services → SmartHome Serwis → ⋮ →
 Download diagnostics. Details: [PRIVACY.md](PRIVACY.md).
 
 ### Installation
 
 1. Install [HACS](https://hacs.xyz/docs/use/) if you do not have it.
 2. Add this repository to HACS:
-   [![Open in HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=Galusz&repository=smarthome-serwis-opieka&category=integration)
-   (or HACS → ⋮ → Custom repositories → `https://github.com/Galusz/smarthome-serwis-opieka`, category *Integration*).
-3. Download **SmartHome Serwis Opieka** and restart Home Assistant:
+   [![Open in HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=Galusz&repository=smarthome-serwis&category=integration)
+   (or HACS → ⋮ → Custom repositories → `https://github.com/Galusz/smarthome-serwis`, category *Integration*).
+3. Download **SmartHome Serwis** and restart Home Assistant:
    [![Restart](https://my.home-assistant.io/badges/server_controls.svg)](https://my.home-assistant.io/redirect/server_controls/)
 4. Add the integration:
    [![Add integration](https://my.home-assistant.io/badges/config_flow_start.svg)](https://my.home-assistant.io/redirect/config_flow_start/?domain=smarthome_serwis)
 5. Choose the sharing level and confirm consent. HA shows a **QR code** and a **6-digit code**; the installer scans it in the app
    (Manager → Add home → Scan code) or types the code.
 6. **Compare the 6-digit security code** on both screens. If they differ, choose "The codes differ" – pairing stops.
-7. Done: a **"Opieka serwisowa"** (care) device appears with installer, care-until, last-check, problem-description,
+7. Done: a **"SmartHome Serwis"** (care) device appears with installer, care-until, last-check, problem-description,
    report-a-problem and sharing entities. A ready dashboard card is in the integration options.
 
 ### Client controls

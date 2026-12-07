@@ -39,12 +39,12 @@ _LOGGER = logging.getLogger(__name__)
 DASHBOARD_CARD = """type: entities
 title: {title}
 entities:
-  - sensor.opieka_serwisowa_instalator
-  - sensor.opieka_serwisowa_opieka_do
-  - sensor.opieka_serwisowa_ostatnie_sprawdzenie
-  - text.opieka_serwisowa_opis_problemu
-  - button.opieka_serwisowa_zglos_problem
-  - switch.opieka_serwisowa_udostepnianie"""
+  - sensor.smarthome_serwis_instalator
+  - sensor.smarthome_serwis_serwis_do
+  - sensor.smarthome_serwis_ostatnie_sprawdzenie
+  - text.smarthome_serwis_opis_problemu
+  - button.smarthome_serwis_zglos_problem
+  - switch.smarthome_serwis_udostepnianie"""
 
 
 def dashboard_card(hass) -> str:
@@ -238,10 +238,10 @@ class SmartHomeSerwisConfigFlow(ConfigFlow, domain=C.DOMAIN):
         pl = (self.hass.config.language or "").lower().startswith("pl")
         persistent_notification.async_create(
             self.hass,
-            f"Twój dom jest pod opieką **{company}**. Ustawienia → Urządzenia i usługi → SmartHome Serwis Opieka."
+            f"Twój dom jest pod opieką **{company}**. Ustawienia → Urządzenia i usługi → SmartHome Serwis."
             if pl else
             f"Your home is now cared for by **{bundle.card.company or 'your installer'}**. "
-            "Settings → Devices & services → SmartHome Serwis Opieka.",
+            "Settings → Devices & services → SmartHome Serwis.",
             title=C.NOTIFY_TITLE,
             notification_id=f"{C.DOMAIN}_paired",
         )
