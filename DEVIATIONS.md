@@ -9,7 +9,7 @@ what differs and why.
 |---|---|---|---|
 | 1 | `requirements: ["segno==1.6.x"]` for the QR code | **No requirements.** `qr.py` contains a small QR encoder (byte mode, ECC M, versions 1–10). It was checked module-for-module against Nayuki's `qrcodegen` (all 8 masks and the automatic mask choice) and `python-qrcode`; `tests/test_qr.py` compares with reference matrices | Owner's constraint for this phase: only libraries from HA core (`cryptography`, `aiohttp`) |
 | 2 | Vectors in `protocol/vectors/*.json` inside the agent repo | One file `smarthome/protocol/test-vectors.json` (monorepo for now); tests read `../protocol` | Shared by Python and the future Dart package; move into the public repo when it is split out |
-| 3 | `brand/icon.png`, `brand/logo.png` | Not included | No artwork yet ("[do sprawdzenia]" in the spec as well) |
+| 3 | `brand/icon.png`, `brand/logo.png` | `custom_components/smarthome_serwis/brand/icon.png` (+ `icon@2x.png`), no logo yet | Simple placeholder icon; HACS requires brand assets |
 | 4 | README.md (EN) + README.pl.md | One README.md with PL and EN sections | Owner's request for this phase |
 
 ## Protocol details the spec left open (now fixed and documented in `smarthome/protocol/README.md`)
